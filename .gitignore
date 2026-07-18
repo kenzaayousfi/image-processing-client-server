@@ -1,0 +1,18 @@
+# Executables
+client
+server
+worker
+
+# Build artifacts
+*.o
+
+# Generated images
+images_out/
+
+# Editors
+.vscode/
+.idea/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
